@@ -329,7 +329,7 @@ metacpan::crons::api:
         hour : 1
         ensure : absent
     bus_factor:
-        cmd : 'bus_factor'
+        cmd : 'busfactor'
         minute : 30
         hour : 3
         ensure : absent
