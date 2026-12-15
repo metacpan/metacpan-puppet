@@ -111,3 +111,7 @@ metacpan::users:
         admin    : true
         fullname : "Alexander Hartmaier <abraxxa@cpan.org>"
         no_passwd_sudo : true
+    davidp:
+        admin    : true
+        fullname : "David Precious <davidp@preshweb.co.uk>"
+        no_passwd_sudo : true
