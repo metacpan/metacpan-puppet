@@ -144,15 +144,6 @@ metacpan::web::static:
           template: 'munin_cgi'
 
 
-  metacpan-explorer:
-    git_source: 'https://github.com/metacpan/metacpan-explorer.git'
-    git_revision: 'master'
-    vhost_html: /home/%{hiera('metacpan::user')}/metacpan-explorer/build
-    vhost_aliases:
-      - 'explorer.metacpan.org'
-      - "explorer.lo.metacpan.org"
-      - "explorer.%{hostname}.metacpan.org"
-
 # NOTE: set to `absent` here - turn on in the node
 metacpan::crons::general:
 
