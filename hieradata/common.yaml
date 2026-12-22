@@ -144,12 +144,6 @@ metacpan::web::static:
           template: 'munin_cgi'
 
 
-  metacpan-vmbox:
-    vhost_html: /home/%{hiera('metacpan::user')}/metacpan-vmbox
-    vhost_autoindex: true
-    vhost_aliases:
-      - 'vmbox.metacpan.org'
-
   metacpan-explorer:
     git_source: 'https://github.com/metacpan/metacpan-explorer.git'
     git_revision: 'master'
