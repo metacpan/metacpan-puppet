@@ -110,10 +110,6 @@ metacpan::web::starman:
           location: '/v1/cpan'
       proxy_v1:
           location: '/v1'
-    vhost_extra_configs:
-      socket_io:
-          template: 'socket_io'
-
 
 
 
