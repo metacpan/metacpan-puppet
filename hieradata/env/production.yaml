@@ -31,10 +31,6 @@ metacpan::web::starman:
     git_enable: true
     starman_workers: 30
 
-metacpan::web::static:
-  metacpan-explorer:
-    git_enable: true
-
 metacpan::users:
     leo:
         admin    : true

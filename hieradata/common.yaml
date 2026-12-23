@@ -144,32 +144,6 @@ metacpan::web::static:
           template: 'munin_cgi'
 
 
-  metacpan-web-redirect:
-    vhost_aliases:
-      - 'www.metacpan.org'
-      - 'www.lo.metacpan.org'
-      - "www.%{hostname}.metacpan.org"
-    vhost_bare: true
-    vhost_ssl: true
-    vhost_extra_configs:
-      rewrite_to_https:
-          template: 'rewrite'
-
-  metacpan-vmbox:
-    vhost_html: /home/%{hiera('metacpan::user')}/metacpan-vmbox
-    vhost_autoindex: true
-    vhost_aliases:
-      - 'vmbox.metacpan.org'
-
-  metacpan-explorer:
-    git_source: 'https://github.com/metacpan/metacpan-explorer.git'
-    git_revision: 'master'
-    vhost_html: /home/%{hiera('metacpan::user')}/metacpan-explorer/build
-    vhost_aliases:
-      - 'explorer.metacpan.org'
-      - "explorer.lo.metacpan.org"
-      - "explorer.%{hostname}.metacpan.org"
-
 # NOTE: set to `absent` here - turn on in the node
 metacpan::crons::general:
 

@@ -4,14 +4,6 @@ class metacpan::web::production(
     $group = hiera('metacpan::group', 'metacpan'),
 ) {
 
-  file { "/home/${user}/metacpan-explorer/build/github.js":
-      ensure => file,
-      owner => $user,
-      group => $group,
-      source => "puppet:///private/metacpan-explorer/github.js",
-      require => Metacpan::Gitrepo['gitrepo_metacpan-explorer'], # after repo created
-  }
-
   file { "/home/${user}/metacpan-api/metacpan_server_local.conf":
       ensure => absent,
   }
