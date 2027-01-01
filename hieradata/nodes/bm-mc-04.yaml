@@ -3,8 +3,6 @@ classes:
   - metacpan_postgres::install_only
   - metacpan_postgres::pgpass
   - minion_queue
-  # Trying this here first, then move to datacenter/bytemark-YO26-york.yaml
-  - metacpan::system::tailscale
 
 minion_queue::service::workers: 5
 minion_queue::service::ensure: running
